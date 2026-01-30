@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Mood Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+        <header>
+            <h1>Daily Mood Tracker</h1>
+            <p class="subtitle">How are you feeling right now?</p>
+        </header>
+
+        <section class="mood-grid" id="moodGrid">
+            <button class="mood-btn" data-mood="Very Happy" aria-label="Very Happy">
+                🤩<span class="mood-label">Great</span>
+            </button>
+            <button class="mood-btn" data-mood="Happy" aria-label="Happy">
+                🙂<span class="mood-label">Good</span>
+            </button>
+            <button class="mood-btn" data-mood="Neutral" aria-label="Neutral">
+                😐<span class="mood-label">Okay</span>
+            </button>
+            <button class="mood-btn" data-mood="Sad" aria-label="Sad">
+                🙁<span class="mood-label">Low</span>
+            </button>
+            <button class="mood-btn" data-mood="Very Sad" aria-label="Very Sad">
+                😫<span class="mood-label">Bad</span>
+            </button>
+        </section>
+
+        <section class="meter-section">
+            <div class="meter-labels">
+                <span>Sad</span>
+                <span class="meter-title">Average Mood</span>
+                <span>Happy</span>
+            </div>
+            <div class="meter-track">
+                <div class="meter-marker" id="moodMeterMarker"></div>
+            </div>
+        </section>
+
+        <section class="feedback-section" id="feedbackArea" hidden>
+            <div class="feedback-message" id="messageText">Select a mood...</div>
+            <div class="timestamp" id="timeText"></div>
+        </section>
+
+        <section class="stats-section">
+            <h3>Session Stats</h3>
+            <div class="stats-list" id="statsList">
+                <div class="stat-item">Great: <span id="count-Very Happy">0</span></div>
+                <div class="stat-item">Good: <span id="count-Happy">0</span></div>
+                <div class="stat-item">Okay: <span id="count-Neutral">0</span></div>
+                <div class="stat-item">Low: <span id="count-Sad">0</span></div>
+                <div class="stat-item">Bad: <span id="count-Very Sad">0</span></div>
+            </div>
+            <button class="reset-btn" id="resetBtn">Reset Today</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
